@@ -85,17 +85,7 @@ to improve my technical and analytical skills.
 | Database | SQL |
 | BI Tools | Power BI |
 
----
 
-## 📂 My Projects
-
-### 🎓 Student Report Management System
-A Python project to manage student details, marks,
-attendance and grades.
-
-### ⏳ Student Time Leak Detector
-A Python project to track productive and non-productive
-time and generate a daily report.
 
 
 ---
